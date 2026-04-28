@@ -1,0 +1,24 @@
+{
+  "name": "albion-api",
+  "version": "1.0.0",
+  "description": "API Node.js para o Albion Trade Empire",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thaylor021/albion-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Thaylor021/albion-api/issues"
+  },
+  "homepage": "https://github.com/Thaylor021/albion-api#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
